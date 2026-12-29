@@ -1,0 +1,9 @@
+transaction_id,risk_score,is_flagged,analyst_status,reasons
+T000448,75,1,new,"transit; struct; night; new_acc"
+T000449,75,1,new,"transit; struct; night; new_acc"
+T000451,87,1,new,"transit; night; cashout; new_acc; atm_ch"
+T000623,73,1,new,"transit; cashout; new_acc; atm_ch"
+T000783,74,1,new,"transit; cycle; night"
+T000784,74,1,new,"transit; cycle; night"
+T000785,74,1,new,"transit; cycle; night"
+T000786,74,1,new,"transit; cycle; night"
